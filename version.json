@@ -1,0 +1,15 @@
+{
+  "versionCode": 13,
+  "versionName": "1.4",
+  "changelog": "Плин 1.4 — адаптація дотиків, новий редактор стилів, ефекти й сліди Glide, три мови інтерфейсу та переклад офлайн. Натисни логотип Плина, щоб переглянути всі вісім слайдів. OCR доступний лише у Full.",
+  "assets": {
+    "full": {
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.4/Plyn-1.4-full.apk",
+      "sha256": "f75ea0b7cbeb9748e6f6cf8f6e4706baa35930131fcd5f440a1311922f7b3c92"
+    },
+    "lite": {
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.4/Plyn-1.4-lite.apk",
+      "sha256": "904adb5e648381a38604d80e1464aad4aec24ac33288b6fbb6002b9ba8c8bb8b"
+    }
+  }
+}
