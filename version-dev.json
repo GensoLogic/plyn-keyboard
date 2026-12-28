@@ -1,19 +1,14 @@
 {
-  "versionCode": 16,
-  "versionName": "1.5-dev.3",
-  "changelog": "Редактор міні-вікон, компактні сервіси й хват, власні дії Enter. Новий пошук серед 3 963 емодзі та гнучкі нагадування про оновлення. Перед встановленням збережи .plynbak.",
-  "changelog_en": "Customize mini panels, open services and grip controls above the keys, and assign your own Enter actions. Search 3,963 emoji and choose when to see update reminders. Save a .plynbak backup before installing.",
-  "changelog_ru": "Редактор мини-окон, компактные сервисы и хват, свои действия Enter. Поиск среди 3 963 эмодзи и гибкие напоминания об обновлениях. Перед установкой сохрани .plynbak.",
+  "versionCode": 17,
+  "versionName": "1.5-dev.4",
+  "changelog": "Виправлено індикатор 1/2. Оптимізовано набір, пошук емодзі й міні-вікна. Лише Full. Зробіть копію .plynbak.",
+  "changelog_en": "Fixed the 1/2 indicator. Optimized typing, emoji search and mini windows. Full only. Make a .plynbak backup.",
+  "changelog_ru": "Исправлен индикатор 1/2. Оптимизированы набор, поиск эмодзи и мини-окна. Только Full. Сделайте копию .plynbak.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5-dev.3/Plyn-1.5-dev.3-full.apk",
-      "sha256": "2134400f45cdbb0d26b6066e98875e3981e59571f83c6e695e1b367961f023ed",
-      "size": 28263176
-    },
-    "lite": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5-dev.3/Plyn-1.5-dev.3-lite.apk",
-      "sha256": "0feebdd0fd5816833256279ab2a27f5e5d242f87c6cbfc048d4c7881daae9576",
-      "size": 16940672
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5-dev.4/Plyn-1.5-dev.4-full.apk",
+      "sha256": "13f613a385d28ebdcd5aea8354b5ce661b52a2e994c813684a4b8bc4f360bfd2",
+      "size": 28126563
     }
   }
 }
