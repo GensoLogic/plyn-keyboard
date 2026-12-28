@@ -1,15 +1,14 @@
 {
-  "versionCode": 13,
-  "versionName": "1.4",
-  "changelog": "Плин 1.4 — адаптація дотиків, новий редактор стилів, ефекти й сліди Glide, три мови інтерфейсу та переклад офлайн. Натисни логотип Плина, щоб переглянути всі вісім слайдів. OCR доступний лише у Full.",
+  "versionCode": 19,
+  "versionName": "1.5",
+  "changelog": "Компактний друк. Міні-вікна з редактором, власні дії Enter, 3 963 емодзі, автозаповнення й канали Stable/DEV. Випуск лише Full. Lite залишається на 1.4.",
+  "changelog_en": "Compact Print. Editable mini windows, custom Enter actions, 3,963 emoji, autofill and Stable/DEV channels. Full only. Lite remains on 1.4.",
+  "changelog_ru": "Компактная печать. Мини-окна с редактором, свои действия Enter, 3 963 эмодзи, автозаполнение и каналы Stable/DEV. Выпуск только Full. Lite остаётся на 1.4.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.4/Plyn-1.4-full.apk",
-      "sha256": "f75ea0b7cbeb9748e6f6cf8f6e4706baa35930131fcd5f440a1311922f7b3c92"
-    },
-    "lite": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.4/Plyn-1.4-lite.apk",
-      "sha256": "904adb5e648381a38604d80e1464aad4aec24ac33288b6fbb6002b9ba8c8bb8b"
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5/Plyn-1.5-full.apk",
+      "sha256": "a750504a7446f5cfe82439a9f3f57d7f090c267d7ba88e9f0d0452615d45d55b",
+      "size": 28175715
     }
   }
 }
