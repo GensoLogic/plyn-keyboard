@@ -1,19 +1,19 @@
 {
-  "versionCode": 15,
-  "versionName": "1.5-dev.2",
-  "changelog": "Міні-вікна перекладу, буфера, калькулятора й мов. Швидкі дії, налаштовуване утримання Enter та автозаповнення Android у рядку підказок. Перед оновленням збережи .plynbak.",
-  "changelog_en": "Mini panels for translation, clipboard, calculator and languages. Quick actions, a configurable Enter hold and Android Autofill in the suggestion strip. Save a .plynbak backup before updating.",
-  "changelog_ru": "Мини-окна перевода, буфера, калькулятора и языков. Быстрые действия, настройка удержания Enter и автозаполнение Android в строке подсказок. Перед обновлением сохрани .plynbak.",
+  "versionCode": 16,
+  "versionName": "1.5-dev.3",
+  "changelog": "Редактор міні-вікон, компактні сервіси й хват, власні дії Enter. Новий пошук серед 3 963 емодзі та гнучкі нагадування про оновлення. Перед встановленням збережи .plynbak.",
+  "changelog_en": "Customize mini panels, open services and grip controls above the keys, and assign your own Enter actions. Search 3,963 emoji and choose when to see update reminders. Save a .plynbak backup before installing.",
+  "changelog_ru": "Редактор мини-окон, компактные сервисы и хват, свои действия Enter. Поиск среди 3 963 эмодзи и гибкие напоминания об обновлениях. Перед установкой сохрани .plynbak.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5-dev.2/Plyn-1.5-dev.2-full.apk",
-      "sha256": "868925a2808681392a347bb9f044c7cf667600b4df1581d2a16eac3c8bf66005",
-      "size": 28033661
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5-dev.3/Plyn-1.5-dev.3-full.apk",
+      "sha256": "2134400f45cdbb0d26b6066e98875e3981e59571f83c6e695e1b367961f023ed",
+      "size": 28263176
     },
     "lite": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5-dev.2/Plyn-1.5-dev.2-lite.apk",
-      "sha256": "b09df255d6234fc3c4861892dfd7e64f7a3fa8d6d10c55312c5eaf003d3a1472",
-      "size": 16711157
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5-dev.3/Plyn-1.5-dev.3-lite.apk",
+      "sha256": "0feebdd0fd5816833256279ab2a27f5e5d242f87c6cbfc048d4c7881daae9576",
+      "size": 16940672
     }
   }
 }
