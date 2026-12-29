@@ -1,14 +1,14 @@
 {
-  "versionCode": 22,
-  "versionName": "1.5.3-dev.1",
-  "changelog": "Персоналізація об’єднує теми застосунку, фони, звуки й налаштування Хабу. Тема клавіатури тепер незалежна. У Центрі оновлень налаштування поруч із перевіркою. Статистика позначає дні без даних про тип введення.",
-  "changelog_en": "Personalization brings together app themes, backgrounds, sounds and Hub settings. The keyboard keeps its own theme. Update settings are next to the check button. Statistics now explain gaps in input type data.",
-  "changelog_ru": "Персонализация объединяет темы приложения, фоны, звуки и настройки Хаба. У клавиатуры своя тема. Настройки обновлений рядом с кнопкой проверки. Статистика поясняет пропуски в данных о типе ввода.",
+  "versionCode": 23,
+  "versionName": "1.5.4-dev.1",
+  "changelog": "Plyn Hub 2.0 — головний екран зі станом клавіатури. Перемикай адаптацію клавіш, еко-режим і живі фони. Картки використовують тему застосунку. У пошуку працюють фірмові назви й звичні описи.",
+  "changelog_en": "Plyn Hub 2.0 — home screen with keyboard status. Toggle touch adaptation, battery saver and live backgrounds. Cards follow the app theme. Search by feature name or description.",
+  "changelog_ru": "Plyn Hub 2.0 — главный экран со статусом клавиатуры. Переключай адаптацию клавиш, эко-режим и живые фоны. Карточки используют тему приложения. Поиск понимает фирменные названия и привычные описания.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.3-dev.1/Plyn-1.5.3-dev.1-full.apk",
-      "sha256": "ac38079b57a211a5920f512b9d9624fc2c2383edf6b4f187af07a7bab3953432",
-      "size": 28245403
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.4-dev.1/Plyn-1.5.4-dev.1-full.apk",
+      "sha256": "3f46642b3eddce95ee4a57c32df774641d6de7d8714ee6336959193c6d4adb43",
+      "size": 28261787
     }
   }
 }
