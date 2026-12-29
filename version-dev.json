@@ -1,14 +1,14 @@
 {
-  "versionCode": 21,
-  "versionName": "1.5.2-dev.1",
-  "changelog": "Новий Хаб із перевіркою готовності, швидкими перемикачами й власним порядком пунктів. У статистиці — графік WPM і Glide, баланс введення, серія днів та теплова карта. Нові показники збираються локально за згодою. Перед оновленням створи копію .plynbak.",
-  "changelog_en": "The new Hub shows setup progress, quick switches and configurable shortcuts. Statistics now include WPM and Glide charts, input balance, streaks and a heat map. New metrics are stored locally with consent. Make a .plynbak backup before updating.",
-  "changelog_ru": "Новый Хаб с проверкой готовности, быстрыми переключателями и настройкой порядка пунктов. В статистике появились график WPM и Glide, баланс ввода, серия дней и тепловая карта. Новые показатели собираются локально с согласия. Перед обновлением создай копию .plynbak.",
+  "versionCode": 22,
+  "versionName": "1.5.3-dev.1",
+  "changelog": "Персоналізація об’єднує теми застосунку, фони, звуки й налаштування Хабу. Тема клавіатури тепер незалежна. У Центрі оновлень налаштування поруч із перевіркою. Статистика позначає дні без даних про тип введення.",
+  "changelog_en": "Personalization brings together app themes, backgrounds, sounds and Hub settings. The keyboard keeps its own theme. Update settings are next to the check button. Statistics now explain gaps in input type data.",
+  "changelog_ru": "Персонализация объединяет темы приложения, фоны, звуки и настройки Хаба. У клавиатуры своя тема. Настройки обновлений рядом с кнопкой проверки. Статистика поясняет пропуски в данных о типе ввода.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.2-dev.1/Plyn-1.5.2-dev.1-full.apk",
-      "sha256": "5e749aab79b68895c4dbecef4ef62519966a031783e9693dd98a053790dd3c86",
-      "size": 28216787
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.3-dev.1/Plyn-1.5.3-dev.1-full.apk",
+      "sha256": "ac38079b57a211a5920f512b9d9624fc2c2383edf6b4f187af07a7bab3953432",
+      "size": 28245403
     }
   }
 }
