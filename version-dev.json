@@ -1,14 +1,14 @@
 {
-  "versionCode": 20,
-  "versionName": "1.5.1-dev.1",
-  "changelog": "Новий центр версій. Канал і розклад зібрано разом. Архів Stable показує лише стабільні випуски.",
-  "changelog_en": "New update center. Channel and schedule settings are together. The Stable archive shows only stable releases.",
-  "changelog_ru": "Новый центр версий. Канал и расписание собраны вместе. В архиве Stable только стабильные выпуски.",
+  "versionCode": 21,
+  "versionName": "1.5.2-dev.1",
+  "changelog": "Новий Хаб із перевіркою готовності, швидкими перемикачами й власним порядком пунктів. У статистиці — графік WPM і Glide, баланс введення, серія днів та теплова карта. Нові показники збираються локально за згодою. Перед оновленням створи копію .plynbak.",
+  "changelog_en": "The new Hub shows setup progress, quick switches and configurable shortcuts. Statistics now include WPM and Glide charts, input balance, streaks and a heat map. New metrics are stored locally with consent. Make a .plynbak backup before updating.",
+  "changelog_ru": "Новый Хаб с проверкой готовности, быстрыми переключателями и настройкой порядка пунктов. В статистике появились график WPM и Glide, баланс ввода, серия дней и тепловая карта. Новые показатели собираются локально с согласия. Перед обновлением создай копию .plynbak.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.1-dev.1/Plyn-1.5.1-dev.1-full.apk",
-      "sha256": "f0fcc17b3d9014bc47abfcd42056be941c48f6bbaccaf07d4772c90e5c72a6d3",
-      "size": 28155291
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.2-dev.1/Plyn-1.5.2-dev.1-full.apk",
+      "sha256": "5e749aab79b68895c4dbecef4ef62519966a031783e9693dd98a053790dd3c86",
+      "size": 28216787
     }
   }
 }
