@@ -1,14 +1,14 @@
 {
-  "versionCode": 18,
-  "versionName": "1.5-dev.5",
-  "changelog": "Поліпшено навігацію назад, відступи над клавіатурою й контраст міні-вікон. Виправлено обробку порожніх дій Enter і нестачі місця для OTA. Лише Full.",
-  "changelog_en": "Improved back navigation, keyboard insets and mini window contrast. Fixed empty Enter actions and low storage handling during updates. Full only.",
-  "changelog_ru": "Улучшены навигация назад, отступы над клавиатурой и контраст мини-окон. Исправлена обработка пустых действий Enter и нехватки места для OTA. Только Full.",
+  "versionCode": 20,
+  "versionName": "1.5.1-dev.1",
+  "changelog": "Новий центр версій. Канал і розклад зібрано разом. Архів Stable показує лише стабільні випуски.",
+  "changelog_en": "New update center. Channel and schedule settings are together. The Stable archive shows only stable releases.",
+  "changelog_ru": "Новый центр версий. Канал и расписание собраны вместе. В архиве Stable только стабильные выпуски.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5-dev.5/Plyn-1.5-dev.5-full.apk",
-      "sha256": "06abeaf588b7d4fc681870b76ce4c390de542664fb826222cf3c5f1d2be9f599",
-      "size": 28171619
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.1-dev.1/Plyn-1.5.1-dev.1-full.apk",
+      "sha256": "f0fcc17b3d9014bc47abfcd42056be941c48f6bbaccaf07d4772c90e5c72a6d3",
+      "size": 28155291
     }
   }
 }
