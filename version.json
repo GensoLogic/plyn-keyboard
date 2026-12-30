@@ -1,14 +1,14 @@
 {
-  "versionCode": 19,
-  "versionName": "1.5",
-  "changelog": "Компактний друк. Міні-вікна з редактором, власні дії Enter, 3 963 емодзі, автозаповнення й канали Stable/DEV. Випуск лише Full. Lite залишається на 1.4.",
-  "changelog_en": "Compact Print. Editable mini windows, custom Enter actions, 3,963 emoji, autofill and Stable/DEV channels. Full only. Lite remains on 1.4.",
-  "changelog_ru": "Компактная печать. Мини-окна с редактором, свои действия Enter, 3 963 эмодзи, автозаполнение и каналы Stable/DEV. Выпуск только Full. Lite остаётся на 1.4.",
+  "versionCode": 27,
+  "versionName": "1.6",
+  "changelog": "Compact Print · 8 незалежних тем застосунку, Plyn Hub і нова статистика. Налаштуй напівпрозоре меню інструментів клавіатури. Два етапи першого запуску, короткий огляд після оновлення та ілюстрований архів версій.",
+  "changelog_en": "Compact Print · 8 independent app themes, Plyn Hub and new statistics. Customize the translucent keyboard tools menu. Two-stage setup, a quick tour after upgrading and an illustrated version archive.",
+  "changelog_ru": "Compact Print · 8 независимых тем приложения, Plyn Hub и новая статистика. Настрой полупрозрачное меню инструментов клавиатуры. Два этапа первого запуска, краткий обзор после обновления и архив версий с иллюстрациями.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5/Plyn-1.5-full.apk",
-      "sha256": "a750504a7446f5cfe82439a9f3f57d7f090c267d7ba88e9f0d0452615d45d55b",
-      "size": 28175715
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.6/Plyn-1.6-full.apk",
+      "sha256": "9c877c4b4a507fc74bea0f488b2711b2facd30c751303324e65f2073cbd5e29c",
+      "size": 28278339
     }
   }
 }
