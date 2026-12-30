@@ -1,14 +1,14 @@
 {
-  "versionCode": 25,
-  "versionName": "1.5.6-dev.1",
-  "changelog": "Чотири нові теми застосунку — Forest, Amber, Graphite і Sakura. З увімкненими живими фонами Plyn Aura хвиля переходить у логотип. У Plyn Hub картка «Стиль і теми» відкриває оформлення клавіатури.",
-  "changelog_en": "Four new app themes — Forest, Amber, Graphite and Sakura. With Plyn Aura live backgrounds enabled, the wave settles into the logo at launch. Style & Themes in Plyn Hub opens keyboard styles.",
-  "changelog_ru": "Четыре новые темы приложения — Forest, Amber, Graphite и Sakura. С живыми фонами Plyn Aura волна при запуске переходит в логотип. В Plyn Hub карточка «Стиль и темы» открывает оформление клавиатуры.",
+  "versionCode": 26,
+  "versionName": "1.5.7-dev.1",
+  "changelog": "Меню «Інструменти» на клавіатурі отримало адаптивну сітку в кольорах клавіатури. Хвиля позначає останній вибір. У режимі Plyn Eco меню відкривається без руху.",
+  "changelog_en": "The keyboard’s Tools menu now uses a responsive grid in your keyboard colors. A wave marks your last choice. Plyn Eco turns off the menu animations.",
+  "changelog_ru": "Меню «Инструменты» на клавиатуре получило адаптивную сетку в цветах клавиатуры. Волна отмечает последний выбор. В режиме Plyn Eco меню открывается без анимаций.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.6-dev.1/Plyn-1.5.6-dev.1-full.apk",
-      "sha256": "e0575ff24d389a4ec47f94c712a2ae456bbcb2bc2aa8e552ae6eab8633acc8aa",
-      "size": 28253651
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.7-dev.1/Plyn-1.5.7-dev.1-full.apk",
+      "sha256": "4000de85c060cf64786e72ddac3ae6f5a82e78a7e1fcb1b12ec44084c9036eca",
+      "size": 28261843
     }
   }
 }
