@@ -1,14 +1,14 @@
 {
-  "versionCode": 24,
-  "versionName": "1.5.5-dev.1",
-  "changelog": "Інструменти й Plyn Hub отримали живі ілюстрації. Налаштування міні-вікон Plyn Float відкриваються з Інструментів. Plyn Glide працює у звичайних полях без навчання. Окремий приватний режим прибрано. Паролі й PIN захищені автоматично.",
-  "changelog_en": "Animated artwork in Tools and Plyn Hub. Open Plyn Float mini-window settings from Tools. Plyn Glide works in regular fields with learning disabled. The separate private mode has been removed. Passwords and PINs are protected automatically.",
-  "changelog_ru": "Живые иллюстрации в Инструментах и Plyn Hub. Настройки мини-окон Plyn Float открываются из Инструментов. Plyn Glide работает в обычных полях без обучения. Отдельный приватный режим убран. Пароли и PIN защищены автоматически.",
+  "versionCode": 25,
+  "versionName": "1.5.6-dev.1",
+  "changelog": "Чотири нові теми застосунку — Forest, Amber, Graphite і Sakura. З увімкненими живими фонами Plyn Aura хвиля переходить у логотип. У Plyn Hub картка «Стиль і теми» відкриває оформлення клавіатури.",
+  "changelog_en": "Four new app themes — Forest, Amber, Graphite and Sakura. With Plyn Aura live backgrounds enabled, the wave settles into the logo at launch. Style & Themes in Plyn Hub opens keyboard styles.",
+  "changelog_ru": "Четыре новые темы приложения — Forest, Amber, Graphite и Sakura. С живыми фонами Plyn Aura волна при запуске переходит в логотип. В Plyn Hub карточка «Стиль и темы» открывает оформление клавиатуры.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.5-dev.1/Plyn-1.5.5-dev.1-full.apk",
-      "sha256": "34d7c1bbccec0d15947c0c7582463709025e255243748a431e032ac4df153cd7",
-      "size": 28245403
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.6-dev.1/Plyn-1.5.6-dev.1-full.apk",
+      "sha256": "e0575ff24d389a4ec47f94c712a2ae456bbcb2bc2aa8e552ae6eab8633acc8aa",
+      "size": 28253651
     }
   }
 }
