@@ -1,14 +1,14 @@
 {
-  "versionCode": 23,
-  "versionName": "1.5.4-dev.1",
-  "changelog": "Plyn Hub 2.0 — головний екран зі станом клавіатури. Перемикай адаптацію клавіш, еко-режим і живі фони. Картки використовують тему застосунку. У пошуку працюють фірмові назви й звичні описи.",
-  "changelog_en": "Plyn Hub 2.0 — home screen with keyboard status. Toggle touch adaptation, battery saver and live backgrounds. Cards follow the app theme. Search by feature name or description.",
-  "changelog_ru": "Plyn Hub 2.0 — главный экран со статусом клавиатуры. Переключай адаптацию клавиш, эко-режим и живые фоны. Карточки используют тему приложения. Поиск понимает фирменные названия и привычные описания.",
+  "versionCode": 24,
+  "versionName": "1.5.5-dev.1",
+  "changelog": "Інструменти й Plyn Hub отримали живі ілюстрації. Налаштування міні-вікон Plyn Float відкриваються з Інструментів. Plyn Glide працює у звичайних полях без навчання. Окремий приватний режим прибрано. Паролі й PIN захищені автоматично.",
+  "changelog_en": "Animated artwork in Tools and Plyn Hub. Open Plyn Float mini-window settings from Tools. Plyn Glide works in regular fields with learning disabled. The separate private mode has been removed. Passwords and PINs are protected automatically.",
+  "changelog_ru": "Живые иллюстрации в Инструментах и Plyn Hub. Настройки мини-окон Plyn Float открываются из Инструментов. Plyn Glide работает в обычных полях без обучения. Отдельный приватный режим убран. Пароли и PIN защищены автоматически.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.4-dev.1/Plyn-1.5.4-dev.1-full.apk",
-      "sha256": "3f46642b3eddce95ee4a57c32df774641d6de7d8714ee6336959193c6d4adb43",
-      "size": 28261787
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.5-dev.1/Plyn-1.5.5-dev.1-full.apk",
+      "sha256": "34d7c1bbccec0d15947c0c7582463709025e255243748a431e032ac4df153cd7",
+      "size": 28245403
     }
   }
 }
