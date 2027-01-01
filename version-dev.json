@@ -1,14 +1,14 @@
 {
-  "versionCode": 26,
-  "versionName": "1.5.7-dev.1",
-  "changelog": "Меню «Інструменти» на клавіатурі отримало адаптивну сітку в кольорах клавіатури. Хвиля позначає останній вибір. У режимі Plyn Eco меню відкривається без руху.",
-  "changelog_en": "The keyboard’s Tools menu now uses a responsive grid in your keyboard colors. A wave marks your last choice. Plyn Eco turns off the menu animations.",
-  "changelog_ru": "Меню «Инструменты» на клавиатуре получило адаптивную сетку в цветах клавиатуры. Волна отмечает последний выбор. В режиме Plyn Eco меню открывается без анимаций.",
+  "versionCode": 33,
+  "versionName": "1.7-dev.6",
+  "changelog": "Plyn Studio · Виразніші матеріали й ефекти. Сатин, карбон, об’ємні клавіші та перламутр. Чотири форми й чотири нові пресети. Перенось шари між стилями, змінюй силу одним дотиком і захищай читабельність ореолом літер.",
+  "changelog_en": "Plyn Studio · Stronger materials and effects. Satin, carbon, sculpted keycaps and pearl. Four shapes and four new presets. Copy a layer between styles, adjust intensity in one tap and keep letters clear with a halo.",
+  "changelog_ru": "Plyn Studio · Более выразительные материалы и эффекты. Сатин, карбон, объёмные клавиши и перламутр. Четыре формы и четыре новых пресета. Переноси слои между стилями, меняй силу одним касанием и выделяй буквы ореолом.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.5.7-dev.1/Plyn-1.5.7-dev.1-full.apk",
-      "sha256": "4000de85c060cf64786e72ddac3ae6f5a82e78a7e1fcb1b12ec44084c9036eca",
-      "size": 28261843
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.7-dev.6/Plyn-1.7-dev.6-full.apk",
+      "sha256": "6dd639acaba0a04acaba2ac0f73f555cd8319d2890816a0b817859ee8d8ad1da",
+      "size": 28401387
     }
   }
 }
