@@ -1,14 +1,14 @@
 {
-  "versionCode": 27,
-  "versionName": "1.6",
-  "changelog": "Compact Print · 8 незалежних тем застосунку, Plyn Hub і нова статистика. Налаштуй напівпрозоре меню інструментів клавіатури. Два етапи першого запуску, короткий огляд після оновлення та ілюстрований архів версій.",
-  "changelog_en": "Compact Print · 8 independent app themes, Plyn Hub and new statistics. Customize the translucent keyboard tools menu. Two-stage setup, a quick tour after upgrading and an illustrated version archive.",
-  "changelog_ru": "Compact Print · 8 независимых тем приложения, Plyn Hub и новая статистика. Настрой полупрозрачное меню инструментов клавиатуры. Два этапа первого запуска, краткий обзор после обновления и архив версий с иллюстрациями.",
+  "versionCode": 36,
+  "versionName": "1.7",
+  "changelog": "Студія фактур. У Plyn Studio доступні 20 стилів, дев’ять фактур, чотири форми клавіш і обмін файлами .plynstyle. Contrast Guard допомагає читати написи на складних поверхнях. На головній оновлено меню стану клавіатури й вибір швидкої дії.",
+  "changelog_en": "Material Studio. Explore 20 styles, nine finishes and four key shapes in Plyn Studio. Check legibility with Contrast Guard and share .plynstyle files. Home now has a new keyboard status panel and an inline quick action picker.",
+  "changelog_ru": "Студия фактур. В Plyn Studio доступны 20 стилей, девять фактур, четыре формы клавиш и обмен файлами .plynstyle. Contrast Guard помогает читать надписи на сложных поверхностях. На главной обновлены меню состояния клавиатуры и выбор быстрого действия.",
   "assets": {
     "full": {
-      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.6/Plyn-1.6-full.apk",
-      "sha256": "9c877c4b4a507fc74bea0f488b2711b2facd30c751303324e65f2073cbd5e29c",
-      "size": 28278339
+      "url": "https://github.com/GensoLogic/plyn-keyboard/releases/download/v1.7/Plyn-1.7-full.apk",
+      "sha256": "85823d32b9a002d0e47ff1d4884edb1c228ca0334e07bf71626159818cfdf7df",
+      "size": 28446443
     }
   }
 }
